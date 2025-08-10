@@ -1,0 +1,1 @@
+export default ()=> <div className='card'><h2>Premiums</h2></div>

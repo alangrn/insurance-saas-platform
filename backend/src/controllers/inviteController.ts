@@ -1,0 +1,1 @@
+export const sendInvite=(req:any,res:any)=> res.json({token:'demo-token'}); export const acceptInvite=(req:any,res:any)=> res.json({ok:true})

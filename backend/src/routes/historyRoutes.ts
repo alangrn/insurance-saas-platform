@@ -1,0 +1,1 @@
+import express from 'express'; import { getBordereauxHistory } from '../controllers/historyController'; const r=express.Router(); r.get('/', getBordereauxHistory); export default r;

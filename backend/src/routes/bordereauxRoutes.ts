@@ -1,0 +1,1 @@
+import express from 'express'; import { uploadMiddleware, uploadBordereaux } from '../controllers/bordereauxController'; const r=express.Router(); r.post('/upload', uploadMiddleware, uploadBordereaux); export default r;

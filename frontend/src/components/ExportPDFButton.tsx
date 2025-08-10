@@ -1,0 +1,1 @@
+const API=import.meta.env.VITE_API_URL; export default ()=> <button onClick={()=>window.open(`${API.replace(/\/$/,'')}/export`,'_blank')} className='card'>Export PDF</button>

@@ -1,0 +1,1 @@
+import PDFDocument from 'pdfkit'; export const exportReport=(req:any,res:any)=>{ const doc=new PDFDocument(); res.setHeader('Content-Type','application/pdf'); res.setHeader('Content-Disposition','attachment; filename=report.pdf'); doc.pipe(res); doc.fontSize(18).text('Insurance Report'); doc.text('Demo export.'); doc.end(); }

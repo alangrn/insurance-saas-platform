@@ -1,0 +1,1 @@
+import express from 'express'; import { getPolicies } from '../controllers/policiesController'; const r=express.Router(); r.get('/', getPolicies); export default r;

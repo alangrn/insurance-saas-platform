@@ -1,0 +1,1 @@
+export const getPremiums=(req:any,res:any)=> res.json([{month:'Jan',written:50000,earned:45000,paid:30000}])

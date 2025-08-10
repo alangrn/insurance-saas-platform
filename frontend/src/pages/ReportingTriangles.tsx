@@ -1,0 +1,1 @@
+export default ()=> <div className='card'><h2>Reporting Triangles</h2></div>

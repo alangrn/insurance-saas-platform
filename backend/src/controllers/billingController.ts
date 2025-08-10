@@ -1,0 +1,1 @@
+export const getSubscriptionOverview=(req:any,res:any)=> res.json({plan:'Pro',limits:{uploads:100,users:25},usage:{uploads:3,users:2}})

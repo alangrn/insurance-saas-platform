@@ -1,0 +1,1 @@
+import express from 'express'; import { normalizeBordereaux } from '../controllers/normalizeController'; const r=express.Router(); r.post('/', normalizeBordereaux); export default r;

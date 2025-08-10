@@ -1,0 +1,11 @@
+generator client { provider = "prisma-client-js" }
+datasource db { provider = "postgresql"; url = env("DATABASE_URL") }
+model Tenant { id Int @id @default(autoincrement()) name String logoUrl String? brandColor String? planId Int? plan SubscriptionPlan? @relation(fields: [planId], references: [id]) users User[] policies Policy[] claims Claim[] uploads BordereauxUpload[] usageLogs UsageLog[] invites InviteToken[] }
+model User { id Int @id @default(autoincrement()) email String @unique password String role String @default("user") tenantId Int tenant Tenant @relation(fields: [tenantId], references: [id]) auditLogs AuditLog[] }
+model Policy { id Int @id @default(autoincrement()) number String @unique holder String startDate DateTime endDate DateTime premium Float tenantId Int tenant Tenant @relation(fields: [tenantId], references: [id]) }
+model Claim { id Int @id @default(autoincrement()) type String status String amount Float createdAt DateTime @default(now()) tenantId Int tenant Tenant @relation(fields: [tenantId], references: [id]) }
+model BordereauxUpload { id Int @id @default(autoincrement()) filename String uploadDate DateTime @default(now()) rawJson Json tenantId Int tenant Tenant @relation(fields: [tenantId], references: [id]) }
+model AuditLog { id Int @id @default(autoincrement()) userId Int action String details String timestamp DateTime @default(now()) user User @relation(fields: [userId], references: [id]) }
+model SubscriptionPlan { id Int @id @default(autoincrement()) name String @unique stripeId String features String tenants Tenant[] }
+model UsageLog { id Int @id @default(autoincrement()) tenantId Int action String amount Int timestamp DateTime @default(now()) tenant Tenant @relation(fields: [tenantId], references: [id]) }
+model InviteToken { id Int @id @default(autoincrement()) email String token String @unique tenantId Int expiresAt DateTime tenant Tenant @relation(fields: [tenantId], references: [id]) }

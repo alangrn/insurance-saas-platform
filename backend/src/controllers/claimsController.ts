@@ -1,0 +1,1 @@
+export const getClaims=(req:any,res:any)=> res.json([{type:'Property',status:'Open',amount:12000}])

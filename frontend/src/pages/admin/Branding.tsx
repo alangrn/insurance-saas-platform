@@ -1,0 +1,1 @@
+import React,{useState} from 'react'; export default function(){ const [logo,setLogo]=useState(''); const [color,setColor]=useState('#0ea5e9'); return <div className='card'><h2>Branding</h2><input placeholder='Logo URL' value={logo} onChange={e=>setLogo(e.target.value)}/><input type='color' value={color} onChange={e=>setColor(e.target.value)}/></div>}

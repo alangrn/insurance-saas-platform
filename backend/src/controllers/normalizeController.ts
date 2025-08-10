@@ -1,0 +1,1 @@
+export const normalizeBordereaux=(req:any,res:any)=> res.json({message:'Normalized demo'})

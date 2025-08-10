@@ -1,0 +1,1 @@
+export const getPolicies=(req:any,res:any)=> res.json([{number:'POL-001',holder:'Alice Smith',premium:1500}])

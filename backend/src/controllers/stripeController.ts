@@ -1,0 +1,1 @@
+export const handleStripeWebhook=(req:any,res:any)=> res.sendStatus(200)

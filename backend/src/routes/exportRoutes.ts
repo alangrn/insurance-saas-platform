@@ -1,0 +1,1 @@
+import express from 'express'; import { exportReport } from '../controllers/exportController'; const r=express.Router(); r.get('/', exportReport); export default r;

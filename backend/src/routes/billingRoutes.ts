@@ -1,0 +1,1 @@
+import express from 'express'; import { getSubscriptionOverview } from '../controllers/billingController'; const r=express.Router(); r.get('/', getSubscriptionOverview); export default r;

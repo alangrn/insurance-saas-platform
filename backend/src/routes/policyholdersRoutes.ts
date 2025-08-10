@@ -1,0 +1,1 @@
+import express from 'express'; import { getPolicyholders } from '../controllers/policyholdersController'; const r=express.Router(); r.get('/', getPolicyholders); export default r;

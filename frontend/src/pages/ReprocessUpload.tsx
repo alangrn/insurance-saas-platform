@@ -1,0 +1,1 @@
+const API=import.meta.env.VITE_API_URL; export default ()=> <div className='card'><h2>Reprocess</h2><button onClick={()=>fetch(`${API}/normalize`,{method:'POST'}).then(()=>alert('Done'))} className='card'>Reprocess Latest</button></div>

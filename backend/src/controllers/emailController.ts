@@ -1,0 +1,1 @@
+export const sendReportEmail=(req:any,res:any)=> res.json({message:`Email sent to ${req.body?.to||'recipient'} (simulated)`})

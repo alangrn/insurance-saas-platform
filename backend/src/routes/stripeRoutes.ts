@@ -1,0 +1,1 @@
+import express from 'express'; import { handleStripeWebhook } from '../controllers/stripeController'; const r=express.Router(); r.post('/webhook', express.json(), handleStripeWebhook); export default r;

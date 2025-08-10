@@ -1,0 +1,1 @@
+export const getBordereauxHistory=(req:any,res:any)=> res.json([{id:1,filename:'sample.csv',uploadDate:new Date(),rawJson:[1,2,3]}])

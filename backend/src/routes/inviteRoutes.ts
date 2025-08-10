@@ -1,0 +1,1 @@
+import express from 'express'; import { sendInvite, acceptInvite } from '../controllers/inviteController'; const r=express.Router(); r.post('/send', sendInvite); r.post('/accept', acceptInvite); export default r;

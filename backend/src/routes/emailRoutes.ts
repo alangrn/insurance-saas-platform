@@ -1,0 +1,1 @@
+import express from 'express'; import { sendReportEmail } from '../controllers/emailController'; const r=express.Router(); r.post('/', sendReportEmail); export default r;

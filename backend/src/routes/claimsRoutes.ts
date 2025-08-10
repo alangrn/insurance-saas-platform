@@ -1,0 +1,1 @@
+import express from 'express'; import { getClaims } from '../controllers/claimsController'; const r=express.Router(); r.get('/', getClaims); export default r;

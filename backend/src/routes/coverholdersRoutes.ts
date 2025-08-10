@@ -1,0 +1,1 @@
+import express from 'express'; import { getCoverholders } from '../controllers/coverholdersController'; const r=express.Router(); r.get('/', getCoverholders); export default r;

@@ -1,0 +1,1 @@
+import express from 'express'; import { getPremiums } from '../controllers/premiumsController'; const r=express.Router(); r.get('/', getPremiums); export default r;

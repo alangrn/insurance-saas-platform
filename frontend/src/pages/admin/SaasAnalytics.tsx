@@ -1,0 +1,1 @@
+export default ()=> <div className='card'><h2>SaaS Analytics</h2><p>Charts & tables here.</p></div>

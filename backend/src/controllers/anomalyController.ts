@@ -1,0 +1,1 @@
+export const detectAnomalies=(req:any,res:any)=> res.json({anomalies:[{policy:'POL-001',premium:1500,claims:[{amount:4000,type:'Property'}]}]})

@@ -1,0 +1,1 @@
+export const getPolicyholders=(req:any,res:any)=> res.json([{name:'Alice Smith',email:'alice@example.com'}])

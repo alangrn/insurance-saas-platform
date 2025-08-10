@@ -1,0 +1,1 @@
+import express from 'express'; import { detectAnomalies } from '../controllers/anomalyController'; const r=express.Router(); r.get('/', detectAnomalies); export default r;

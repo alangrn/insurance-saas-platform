@@ -1,0 +1,1 @@
+export const getCoverholders=(req:any,res:any)=> res.json([{name:'UK Specialty Ltd',region:'UK'}])
